@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Desktop/Новая папка"
+		},
+		{
+			"path": "../Desktop/Новая папка/тлеулес"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "САЙТ ДЛЯ ТЛЕУЛЕСА"
+	}
+}
